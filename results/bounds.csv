@@ -1,0 +1,73 @@
+dataset,profile,split,seed,inputs,n_att,n_ben,per_point_upper,union_upper,oracle_lower
+UNSW-NB15,strict,time,0,flow,1000,30000,0.112,0.112,0.102
+UNSW-NB15,strict,time,0,flow + counters,1000,30000,1.0,0.9846,0.108
+UNSW-NB15,strict,time,1,flow,1000,30000,0.121,0.121,0.114
+UNSW-NB15,strict,time,1,flow + counters,1000,30000,1.0,0.988,0.123
+UNSW-NB15,strict,time,2,flow,1000,30000,0.11,0.11,0.104
+UNSW-NB15,strict,time,2,flow + counters,1000,30000,1.0,0.9842,0.115
+UNSW-NB15,strict,random,0,flow,1000,30000,0.118,0.118,0.108
+UNSW-NB15,strict,random,0,flow + counters,1000,30000,1.0,0.9891,0.115
+UNSW-NB15,strict,random,1,flow,1000,30000,0.122,0.122,0.113
+UNSW-NB15,strict,random,1,flow + counters,1000,30000,1.0,0.9914,0.131
+UNSW-NB15,strict,random,2,flow,1000,30000,0.123,0.1223,0.113
+UNSW-NB15,strict,random,2,flow + counters,1000,30000,1.0,0.993,0.12
+UNSW-NB15,trusted,time,0,flow,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,time,0,flow + counters,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,time,1,flow,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,time,1,flow + counters,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,time,2,flow,1000,30000,1.0,1.0,0.999
+UNSW-NB15,trusted,time,2,flow + counters,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,random,0,flow,1000,30000,1.0,1.0,0.999
+UNSW-NB15,trusted,random,0,flow + counters,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,random,1,flow,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,random,1,flow + counters,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,random,2,flow,1000,30000,1.0,1.0,1.0
+UNSW-NB15,trusted,random,2,flow + counters,1000,30000,1.0,1.0,1.0
+BoT-IoT,strict,time,0,flow,1000,399,0.342,0.342,0.002
+BoT-IoT,strict,time,0,flow + counters,1000,399,1.0,1.0,1.0
+BoT-IoT,strict,time,1,flow,1000,399,0.309,0.309,0.0
+BoT-IoT,strict,time,1,flow + counters,1000,399,1.0,1.0,1.0
+BoT-IoT,strict,time,2,flow,1000,399,0.331,0.331,0.004
+BoT-IoT,strict,time,2,flow + counters,1000,399,1.0,1.0,1.0
+BoT-IoT,strict,random,0,flow,1000,3591,0.32,0.32,0.007
+BoT-IoT,strict,random,0,flow + counters,1000,3591,1.0,1.0,0.995
+BoT-IoT,strict,random,1,flow,1000,3724,0.327,0.327,0.007
+BoT-IoT,strict,random,1,flow + counters,1000,3724,1.0,1.0,0.984
+BoT-IoT,strict,random,2,flow,1000,3640,0.338,0.338,0.003
+BoT-IoT,strict,random,2,flow + counters,1000,3640,1.0,0.9993,0.987
+BoT-IoT,trusted,time,0,flow,1000,399,0.718,0.6939,0.401
+BoT-IoT,trusted,time,0,flow + counters,1000,399,1.0,1.0,1.0
+BoT-IoT,trusted,time,1,flow,1000,399,0.712,0.6809,0.387
+BoT-IoT,trusted,time,1,flow + counters,1000,399,1.0,1.0,1.0
+BoT-IoT,trusted,time,2,flow,1000,399,0.734,0.7069,0.405
+BoT-IoT,trusted,time,2,flow + counters,1000,399,1.0,1.0,1.0
+BoT-IoT,trusted,random,0,flow,1000,3591,0.969,0.9687,0.53
+BoT-IoT,trusted,random,0,flow + counters,1000,3591,1.0,1.0,0.996
+BoT-IoT,trusted,random,1,flow,1000,3724,0.957,0.957,0.521
+BoT-IoT,trusted,random,1,flow + counters,1000,3724,1.0,1.0,0.985
+BoT-IoT,trusted,random,2,flow,1000,3640,0.959,0.959,0.522
+BoT-IoT,trusted,random,2,flow + counters,1000,3640,1.0,0.9994,0.989
+ToN-IoT,strict,time,0,flow,1000,30000,0.316,0.1846,0.075
+ToN-IoT,strict,time,0,flow + counters,1000,30000,0.993,0.659,0.386
+ToN-IoT,strict,time,1,flow,1000,30000,0.367,0.2038,0.087
+ToN-IoT,strict,time,1,flow + counters,1000,30000,0.99,0.6977,0.397
+ToN-IoT,strict,time,2,flow,1000,30000,0.318,0.2025,0.095
+ToN-IoT,strict,time,2,flow + counters,1000,30000,0.995,0.6985,0.366
+ToN-IoT,strict,random,0,flow,1000,30000,0.387,0.3453,0.218
+ToN-IoT,strict,random,0,flow + counters,1000,30000,0.965,0.8978,0.623
+ToN-IoT,strict,random,1,flow,1000,30000,0.344,0.3161,0.2
+ToN-IoT,strict,random,1,flow + counters,1000,30000,0.966,0.8766,0.569
+ToN-IoT,strict,random,2,flow,1000,30000,0.37,0.3392,0.211
+ToN-IoT,strict,random,2,flow + counters,1000,30000,0.967,0.887,0.517
+ToN-IoT,trusted,time,0,flow,1000,30000,0.996,0.919,0.633
+ToN-IoT,trusted,time,0,flow + counters,1000,30000,1.0,0.9995,0.903
+ToN-IoT,trusted,time,1,flow,1000,30000,0.998,0.9353,0.682
+ToN-IoT,trusted,time,1,flow + counters,1000,30000,1.0,1.0,0.934
+ToN-IoT,trusted,time,2,flow,1000,30000,0.984,0.92,0.608
+ToN-IoT,trusted,time,2,flow + counters,1000,30000,1.0,0.9965,0.901
+ToN-IoT,trusted,random,0,flow,1000,30000,0.905,0.8781,0.844
+ToN-IoT,trusted,random,0,flow + counters,1000,30000,0.978,0.9393,0.901
+ToN-IoT,trusted,random,1,flow,1000,30000,0.9,0.8743,0.844
+ToN-IoT,trusted,random,1,flow + counters,1000,30000,0.976,0.9376,0.896
+ToN-IoT,trusted,random,2,flow,1000,30000,0.91,0.8821,0.843
+ToN-IoT,trusted,random,2,flow + counters,1000,30000,0.977,0.9461,0.902

@@ -1,0 +1,85 @@
+dataset,profile,host_rank,host_share,method,detection_at_1pct
+UNSW-NB15,strict,1,0.275,Ours: monotone GB + counters,0.1226
+UNSW-NB15,strict,1,0.275,"Monotone GB, no counters",0.1158
+UNSW-NB15,strict,1,0.275,"GB, same inputs as ours",0.9962
+UNSW-NB15,strict,2,0.265,Ours: monotone GB + counters,0.111
+UNSW-NB15,strict,2,0.265,"Monotone GB, no counters",0.1014
+UNSW-NB15,strict,2,0.265,"GB, same inputs as ours",0.997
+UNSW-NB15,strict,3,0.246,Ours: monotone GB + counters,0.0975
+UNSW-NB15,strict,3,0.246,"Monotone GB, no counters",0.098
+UNSW-NB15,strict,3,0.246,"GB, same inputs as ours",0.9971
+UNSW-NB15,strict,4,0.213,Ours: monotone GB + counters,0.1366
+UNSW-NB15,strict,4,0.213,"Monotone GB, no counters",0.1301
+UNSW-NB15,strict,4,0.213,"GB, same inputs as ours",0.9956
+UNSW-NB15,trusted,1,0.275,Ours: monotone GB + counters,0.9999
+UNSW-NB15,trusted,1,0.275,"Monotone GB, no counters",0.9995
+UNSW-NB15,trusted,1,0.275,"GB, same inputs as ours",1.0
+UNSW-NB15,trusted,2,0.265,Ours: monotone GB + counters,1.0
+UNSW-NB15,trusted,2,0.265,"Monotone GB, no counters",0.9994
+UNSW-NB15,trusted,2,0.265,"GB, same inputs as ours",0.9999
+UNSW-NB15,trusted,3,0.246,Ours: monotone GB + counters,0.9999
+UNSW-NB15,trusted,3,0.246,"Monotone GB, no counters",0.9997
+UNSW-NB15,trusted,3,0.246,"GB, same inputs as ours",1.0
+UNSW-NB15,trusted,4,0.213,Ours: monotone GB + counters,1.0
+UNSW-NB15,trusted,4,0.213,"Monotone GB, no counters",0.9997
+UNSW-NB15,trusted,4,0.213,"GB, same inputs as ours",0.9999
+BoT-IoT,strict,1,0.253,Ours: monotone GB + counters,0.9898
+BoT-IoT,strict,1,0.253,"Monotone GB, no counters",0.0058
+BoT-IoT,strict,1,0.253,"GB, same inputs as ours",0.9878
+BoT-IoT,strict,2,0.252,Ours: monotone GB + counters,0.9891
+BoT-IoT,strict,2,0.252,"Monotone GB, no counters",0.003
+BoT-IoT,strict,2,0.252,"GB, same inputs as ours",0.9841
+BoT-IoT,strict,3,0.25,Ours: monotone GB + counters,0.9893
+BoT-IoT,strict,3,0.25,"Monotone GB, no counters",0.005
+BoT-IoT,strict,3,0.25,"GB, same inputs as ours",0.9854
+BoT-IoT,strict,4,0.244,Ours: monotone GB + counters,0.9915
+BoT-IoT,strict,4,0.244,"Monotone GB, no counters",0.0043
+BoT-IoT,strict,4,0.244,"GB, same inputs as ours",0.9878
+BoT-IoT,trusted,1,0.253,Ours: monotone GB + counters,0.9899
+BoT-IoT,trusted,1,0.253,"Monotone GB, no counters",0.4684
+BoT-IoT,trusted,1,0.253,"GB, same inputs as ours",0.9883
+BoT-IoT,trusted,2,0.252,Ours: monotone GB + counters,0.9885
+BoT-IoT,trusted,2,0.252,"Monotone GB, no counters",0.4347
+BoT-IoT,trusted,2,0.252,"GB, same inputs as ours",0.9859
+BoT-IoT,trusted,3,0.25,Ours: monotone GB + counters,0.9892
+BoT-IoT,trusted,3,0.25,"Monotone GB, no counters",0.4561
+BoT-IoT,trusted,3,0.25,"GB, same inputs as ours",0.9877
+BoT-IoT,trusted,4,0.244,Ours: monotone GB + counters,0.9916
+BoT-IoT,trusted,4,0.244,"Monotone GB, no counters",0.4375
+BoT-IoT,trusted,4,0.244,"GB, same inputs as ours",0.9877
+ToN-IoT,strict,1,0.231,Ours: monotone GB + counters,0.7301
+ToN-IoT,strict,1,0.231,"Monotone GB, no counters",0.143
+ToN-IoT,strict,1,0.231,"GB, same inputs as ours",0.7925
+ToN-IoT,strict,2,0.2,Ours: monotone GB + counters,0.7667
+ToN-IoT,strict,2,0.2,"Monotone GB, no counters",0.1754
+ToN-IoT,strict,2,0.2,"GB, same inputs as ours",0.8439
+ToN-IoT,strict,3,0.19,Ours: monotone GB + counters,0.5668
+ToN-IoT,strict,3,0.19,"Monotone GB, no counters",0.3319
+ToN-IoT,strict,3,0.19,"GB, same inputs as ours",0.6451
+ToN-IoT,strict,4,0.129,Ours: monotone GB + counters,0.5769
+ToN-IoT,strict,4,0.129,"Monotone GB, no counters",0.5436
+ToN-IoT,strict,4,0.129,"GB, same inputs as ours",0.9871
+ToN-IoT,strict,5,0.099,Ours: monotone GB + counters,0.566
+ToN-IoT,strict,5,0.099,"Monotone GB, no counters",0.5238
+ToN-IoT,strict,5,0.099,"GB, same inputs as ours",0.8607
+ToN-IoT,strict,6,0.048,Ours: monotone GB + counters,0.7565
+ToN-IoT,strict,6,0.048,"Monotone GB, no counters",0.1037
+ToN-IoT,strict,6,0.048,"GB, same inputs as ours",0.9648
+ToN-IoT,trusted,1,0.231,Ours: monotone GB + counters,0.7614
+ToN-IoT,trusted,1,0.231,"Monotone GB, no counters",0.7707
+ToN-IoT,trusted,1,0.231,"GB, same inputs as ours",0.8105
+ToN-IoT,trusted,2,0.2,Ours: monotone GB + counters,0.7924
+ToN-IoT,trusted,2,0.2,"Monotone GB, no counters",0.8081
+ToN-IoT,trusted,2,0.2,"GB, same inputs as ours",0.8359
+ToN-IoT,trusted,3,0.19,Ours: monotone GB + counters,0.6468
+ToN-IoT,trusted,3,0.19,"Monotone GB, no counters",0.6507
+ToN-IoT,trusted,3,0.19,"GB, same inputs as ours",0.6614
+ToN-IoT,trusted,4,0.129,Ours: monotone GB + counters,0.9796
+ToN-IoT,trusted,4,0.129,"Monotone GB, no counters",0.9872
+ToN-IoT,trusted,4,0.129,"GB, same inputs as ours",0.9979
+ToN-IoT,trusted,5,0.099,Ours: monotone GB + counters,0.9271
+ToN-IoT,trusted,5,0.099,"Monotone GB, no counters",0.9543
+ToN-IoT,trusted,5,0.099,"GB, same inputs as ours",0.9448
+ToN-IoT,trusted,6,0.048,Ours: monotone GB + counters,0.9191
+ToN-IoT,trusted,6,0.048,"Monotone GB, no counters",0.9491
+ToN-IoT,trusted,6,0.048,"GB, same inputs as ours",0.9628

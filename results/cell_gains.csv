@@ -1,0 +1,85 @@
+profile,vs,dataset,split,mean_gain,half,n
+strict,"GB, adversarial retraining",UNSW-NB15,time,11.246,0.05928864330133241,5
+strict,"GB, adversarial retraining",UNSW-NB15,random,11.634,0.18678687917723852,5
+strict,"GB, adversarial retraining",BoT-IoT,time,0.22600000000000176,0.43250206744770675,5
+strict,"GB, adversarial retraining",BoT-IoT,random,0.6840000000000002,0.9058872832616947,5
+strict,"GB, adversarial retraining",ToN-IoT,time,0.598,0.9716526562427952,5
+strict,"GB, adversarial retraining",ToN-IoT,random,37.03,6.490352432898172,5
+strict,"GB, worst-case retraining",UNSW-NB15,time,11.246,0.05928864330133241,5
+strict,"GB, worst-case retraining",UNSW-NB15,random,11.634,0.18678687917723852,5
+strict,"GB, worst-case retraining",BoT-IoT,time,0.23200000000000331,0.307346328286763,5
+strict,"GB, worst-case retraining",BoT-IoT,random,1.3859999999999981,1.2088413697555076,5
+strict,"GB, worst-case retraining",ToN-IoT,time,0.5780000000000001,0.9837160898834281,5
+strict,"GB, worst-case retraining",ToN-IoT,random,37.03,6.490352432898172,5
+strict,"GB, our inputs (unconstrained)",UNSW-NB15,time,11.246,0.05928864330133241,5
+strict,"GB, our inputs (unconstrained)",UNSW-NB15,random,11.634,0.18678687917723852,5
+strict,"GB, our inputs (unconstrained)",BoT-IoT,time,-0.021999999999997577,0.010388506336834531,5
+strict,"GB, our inputs (unconstrained)",BoT-IoT,random,0.24199999999999777,0.5103979143619617,5
+strict,"GB, our inputs (unconstrained)",ToN-IoT,time,0.602,0.9671996687710566,5
+strict,"GB, our inputs (unconstrained)",ToN-IoT,random,37.03,6.490352432898172,5
+strict,"Monotone GB, per-flow (Abbasi et al.)",UNSW-NB15,time,0.6380000000000001,0.013601747613165504,5
+strict,"Monotone GB, per-flow (Abbasi et al.)",UNSW-NB15,random,0.62,0.035119561323402944,5
+strict,"Monotone GB, per-flow (Abbasi et al.)",BoT-IoT,time,99.704,0.0068008738065763715,5
+strict,"Monotone GB, per-flow (Abbasi et al.)",BoT-IoT,random,97.764,0.027203495226329644,5
+strict,"Monotone GB, per-flow (Abbasi et al.)",ToN-IoT,time,0.562,0.9671996687710568,5
+strict,"Monotone GB, per-flow (Abbasi et al.)",ToN-IoT,random,15.886000000000001,6.410580273093612,5
+strict,Monotone RF + counters,UNSW-NB15,time,5.9159999999999995,0.7305586307216094,5
+strict,Monotone RF + counters,UNSW-NB15,random,4.768,3.102848521285428,5
+strict,Monotone RF + counters,BoT-IoT,time,0.8940000000000016,1.0814815018192439,5
+strict,Monotone RF + counters,BoT-IoT,random,2.169999999999996,0.6767353569539034,5
+strict,Monotone RF + counters,ToN-IoT,time,-5.356,4.397073916185009,5
+strict,Monotone RF + counters,ToN-IoT,random,15.336000000000002,5.543717589140407,5
+strict,Dominance rules,UNSW-NB15,time,2.8300000000000005,0.05757359109466767,5
+strict,Dominance rules,UNSW-NB15,random,3.3240000000000003,0.4703268506334561,5
+strict,Dominance rules,BoT-IoT,time,2.946000000000004,1.7459093950035571,5
+strict,Dominance rules,BoT-IoT,random,1.6819999999999973,0.25992034550600085,5
+strict,Dominance rules,ToN-IoT,time,-0.7739999999999999,1.6411726481979592,5
+strict,Dominance rules,ToN-IoT,random,33.25,6.255442347107002,5
+strict,Counter thresholds,UNSW-NB15,time,10.306000000000001,0.059288643301331816,5
+strict,Counter thresholds,UNSW-NB15,random,10.878,0.1896131102456591,5
+strict,Counter thresholds,BoT-IoT,time,15.994000000000005,0.006800873806582411,5
+strict,Counter thresholds,BoT-IoT,random,2.0319999999999956,0.416040826383132,5
+strict,Counter thresholds,ToN-IoT,time,0.31199999999999994,0.9671996687710566,5
+strict,Counter thresholds,ToN-IoT,random,35.35600000000001,6.484034311024258,5
+trusted,"GB, adversarial retraining",UNSW-NB15,time,92.4,1.0201310709873836,5
+trusted,"GB, adversarial retraining",UNSW-NB15,random,58.291999999999994,25.829103921596907,5
+trusted,"GB, adversarial retraining",BoT-IoT,time,0.08000000000000229,0.27778329808681756,5
+trusted,"GB, adversarial retraining",BoT-IoT,random,0.3019999999999978,0.7734978739627077,5
+trusted,"GB, adversarial retraining",ToN-IoT,time,15.219999999999999,3.3595674140660368,5
+trusted,"GB, adversarial retraining",ToN-IoT,random,74.008,1.2399368840665401,5
+trusted,"GB, worst-case retraining",UNSW-NB15,time,97.3,7.154398568940219,5
+trusted,"GB, worst-case retraining",UNSW-NB15,random,75.44200000000001,8.614613456229865,5
+trusted,"GB, worst-case retraining",BoT-IoT,time,0.028000000000003578,0.1472824967401291,5
+trusted,"GB, worst-case retraining",BoT-IoT,random,1.3959999999999972,0.8422564856819121,5
+trusted,"GB, worst-case retraining",ToN-IoT,time,15.338,3.6122116346827235,5
+trusted,"GB, worst-case retraining",ToN-IoT,random,74.008,1.2399368840665401,5
+trusted,"GB, our inputs (unconstrained)",UNSW-NB15,time,96.55,9.578735612932388,5
+trusted,"GB, our inputs (unconstrained)",UNSW-NB15,random,71.19200000000001,9.576745218095189,5
+trusted,"GB, our inputs (unconstrained)",BoT-IoT,time,0.024000000000001798,0.13618739184578216,5
+trusted,"GB, our inputs (unconstrained)",BoT-IoT,random,0.3420000000000001,0.8960393203478322,5
+trusted,"GB, our inputs (unconstrained)",ToN-IoT,time,15.325999999999999,3.6879155690888497,5
+trusted,"GB, our inputs (unconstrained)",ToN-IoT,random,74.008,1.2399368840665401,5
+trusted,"Monotone GB, per-flow (Abbasi et al.)",UNSW-NB15,time,0.039999999999995595,0.0,5
+trusted,"Monotone GB, per-flow (Abbasi et al.)",UNSW-NB15,random,0.043999999999997375,0.01883076688348822,5
+trusted,"Monotone GB, per-flow (Abbasi et al.)",BoT-IoT,time,63.022000000000006,0.31120964993430267,5
+trusted,"Monotone GB, per-flow (Abbasi et al.)",BoT-IoT,random,53.064,0.14416141456780227,5
+trusted,"Monotone GB, per-flow (Abbasi et al.)",ToN-IoT,time,-0.24799999999999983,3.7238060166948,5
+trusted,"Monotone GB, per-flow (Abbasi et al.)",ToN-IoT,random,-2.362000000000004,1.0228251933997818,5
+trusted,Monotone RF + counters,UNSW-NB15,time,24.805999999999997,23.777597455441306,5
+trusted,Monotone RF + counters,UNSW-NB15,random,13.040000000000001,18.018707341299677,5
+trusted,Monotone RF + counters,BoT-IoT,time,1.6040000000000034,1.2004585794546432,5
+trusted,Monotone RF + counters,BoT-IoT,random,5.879999999999998,4.957241465190993,5
+trusted,Monotone RF + counters,ToN-IoT,time,7.383999999999999,4.028617063963924,5
+trusted,Monotone RF + counters,ToN-IoT,random,26.52,20.0861613632826,5
+trusted,Dominance rules,UNSW-NB15,time,53.326,2.0064806140580047,5
+trusted,Dominance rules,UNSW-NB15,random,65.626,8.511869798727613,5
+trusted,Dominance rules,BoT-IoT,time,13.598000000000003,3.9554297561915437,5
+trusted,Dominance rules,BoT-IoT,random,12.065999999999999,4.359722596022782,5
+trusted,Dominance rules,ToN-IoT,time,12.687999999999999,4.253677005124278,5
+trusted,Dominance rules,ToN-IoT,random,55.64,12.67409633452601,5
+trusted,Counter thresholds,UNSW-NB15,time,99.06,0.0,5
+trusted,Counter thresholds,UNSW-NB15,random,99.23599999999999,0.041739122144723896,5
+trusted,Counter thresholds,BoT-IoT,time,15.994000000000005,0.006800873806582411,5
+trusted,Counter thresholds,BoT-IoT,random,2.0559999999999956,0.41036948179034366,5
+trusted,Counter thresholds,ToN-IoT,time,15.075999999999999,3.671659439100491,5
+trusted,Counter thresholds,ToN-IoT,random,72.33399999999999,1.2199182910079436,5

@@ -1,0 +1,235 @@
+profile,dataset,split,method,family,det
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Analysis,0.0
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Backdoor,0.089
+strict,UNSW-NB15,time,Ours: monotone GB + counters,DoS,0.08480000000000001
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Exploits,0.1092
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Fuzzers,0.187
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Generic,0.089
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Reconnaissance,0.035
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Shellcode,0.075
+strict,UNSW-NB15,time,Ours: monotone GB + counters,Worms,0.093
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Analysis,0.0
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.089
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",DoS,0.084
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Exploits,0.1012
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Fuzzers,0.184
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Generic,0.0756
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Reconnaissance,0.03
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Shellcode,0.07
+strict,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Worms,0.093
+strict,UNSW-NB15,time,Counter thresholds,Analysis,0.0
+strict,UNSW-NB15,time,Counter thresholds,Backdoor,0.0
+strict,UNSW-NB15,time,Counter thresholds,DoS,0.003
+strict,UNSW-NB15,time,Counter thresholds,Exploits,0.011
+strict,UNSW-NB15,time,Counter thresholds,Fuzzers,0.006
+strict,UNSW-NB15,time,Counter thresholds,Generic,0.018
+strict,UNSW-NB15,time,Counter thresholds,Reconnaissance,0.012
+strict,UNSW-NB15,time,Counter thresholds,Shellcode,0.015
+strict,UNSW-NB15,time,Counter thresholds,Worms,0.0
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Analysis,0.0
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Backdoor,0.10940000000000001
+strict,UNSW-NB15,random,Ours: monotone GB + counters,DoS,0.0968
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Exploits,0.1204
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Fuzzers,0.1682
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Generic,0.09359999999999999
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Reconnaissance,0.05519999999999999
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Shellcode,0.0602
+strict,UNSW-NB15,random,Ours: monotone GB + counters,Worms,0.1052
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Analysis,0.0
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.11000000000000001
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",DoS,0.0894
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Exploits,0.11520000000000001
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Fuzzers,0.1622
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Generic,0.08639999999999999
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Reconnaissance,0.04460000000000001
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Shellcode,0.0588
+strict,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Worms,0.1052
+strict,UNSW-NB15,random,Counter thresholds,Analysis,0.0
+strict,UNSW-NB15,random,Counter thresholds,Backdoor,0.0
+strict,UNSW-NB15,random,Counter thresholds,DoS,0.008400000000000001
+strict,UNSW-NB15,random,Counter thresholds,Exploits,0.0062
+strict,UNSW-NB15,random,Counter thresholds,Fuzzers,0.006999999999999999
+strict,UNSW-NB15,random,Counter thresholds,Generic,0.0086
+strict,UNSW-NB15,random,Counter thresholds,Reconnaissance,0.0128
+strict,UNSW-NB15,random,Counter thresholds,Shellcode,0.011600000000000001
+strict,UNSW-NB15,random,Counter thresholds,Worms,0.0
+strict,BoT-IoT,time,Ours: monotone GB + counters,DDoS,0.9960000000000001
+strict,BoT-IoT,time,Ours: monotone GB + counters,Theft,0.0
+strict,BoT-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",DDoS,0.003
+strict,BoT-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",Theft,0.023
+strict,BoT-IoT,time,Counter thresholds,DDoS,0.124
+strict,BoT-IoT,time,Counter thresholds,Theft,0.041
+strict,BoT-IoT,random,Ours: monotone GB + counters,DDoS,0.999
+strict,BoT-IoT,random,Ours: monotone GB + counters,DoS,0.9987999999999999
+strict,BoT-IoT,random,Ours: monotone GB + counters,Reconnaissance,0.8347999999999999
+strict,BoT-IoT,random,Ours: monotone GB + counters,Theft,0.0
+strict,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",DDoS,0.002
+strict,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",DoS,0.003
+strict,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",Reconnaissance,0.0232
+strict,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",Theft,0.020200000000000003
+strict,BoT-IoT,random,Counter thresholds,DDoS,0.9965999999999999
+strict,BoT-IoT,random,Counter thresholds,DoS,0.9962
+strict,BoT-IoT,random,Counter thresholds,Reconnaissance,0.6357999999999999
+strict,BoT-IoT,random,Counter thresholds,Theft,0.0
+strict,ToN-IoT,time,Ours: monotone GB + counters,Backdoor,0.3952
+strict,ToN-IoT,time,Ours: monotone GB + counters,ddos,0.743
+strict,ToN-IoT,time,Ours: monotone GB + counters,mitm,0.17079999999999998
+strict,ToN-IoT,time,Ours: monotone GB + counters,password,0.9339999999999999
+strict,ToN-IoT,time,Ours: monotone GB + counters,ransomware,0.6634
+strict,ToN-IoT,time,Ours: monotone GB + counters,xss,0.55
+strict,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.0
+strict,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",ddos,0.0
+strict,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",mitm,0.013000000000000001
+strict,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",password,0.0
+strict,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",ransomware,0.0
+strict,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",xss,0.001
+strict,ToN-IoT,time,Counter thresholds,Backdoor,0.0
+strict,ToN-IoT,time,Counter thresholds,ddos,0.046
+strict,ToN-IoT,time,Counter thresholds,mitm,0.21400000000000002
+strict,ToN-IoT,time,Counter thresholds,password,0.018
+strict,ToN-IoT,time,Counter thresholds,ransomware,0.016
+strict,ToN-IoT,time,Counter thresholds,xss,0.037
+strict,ToN-IoT,random,Ours: monotone GB + counters,Backdoor,0.0
+strict,ToN-IoT,random,Ours: monotone GB + counters,ddos,0.4875999999999999
+strict,ToN-IoT,random,Ours: monotone GB + counters,dos,0.0
+strict,ToN-IoT,random,Ours: monotone GB + counters,injection,0.38920000000000005
+strict,ToN-IoT,random,Ours: monotone GB + counters,mitm,0.0
+strict,ToN-IoT,random,Ours: monotone GB + counters,password,0.4816
+strict,ToN-IoT,random,Ours: monotone GB + counters,ransomware,0.0
+strict,ToN-IoT,random,Ours: monotone GB + counters,scanning,0.0204
+strict,ToN-IoT,random,Ours: monotone GB + counters,xss,0.3566
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.0008
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",ddos,0.11380000000000001
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",dos,0.0014
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",injection,0.25
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",mitm,0.0746
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",password,0.302
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",ransomware,0.5126000000000001
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",scanning,0.0092
+strict,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",xss,0.42560000000000003
+strict,ToN-IoT,random,Counter thresholds,Backdoor,0.0
+strict,ToN-IoT,random,Counter thresholds,ddos,0.021200000000000004
+strict,ToN-IoT,random,Counter thresholds,dos,0.0
+strict,ToN-IoT,random,Counter thresholds,injection,0.0
+strict,ToN-IoT,random,Counter thresholds,mitm,0.0
+strict,ToN-IoT,random,Counter thresholds,password,0.0
+strict,ToN-IoT,random,Counter thresholds,ransomware,0.0
+strict,ToN-IoT,random,Counter thresholds,scanning,0.0668
+strict,ToN-IoT,random,Counter thresholds,xss,0.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Analysis,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Backdoor,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,DoS,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Exploits,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Fuzzers,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Generic,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Reconnaissance,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Shellcode,1.0
+trusted,UNSW-NB15,time,Ours: monotone GB + counters,Worms,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Analysis,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",DoS,0.9960000000000001
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Exploits,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Fuzzers,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Generic,0.999
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Reconnaissance,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Shellcode,1.0
+trusted,UNSW-NB15,time,"Monotone GB, per-flow (Abbasi et al.)",Worms,1.0
+trusted,UNSW-NB15,time,Counter thresholds,Analysis,0.0
+trusted,UNSW-NB15,time,Counter thresholds,Backdoor,0.0
+trusted,UNSW-NB15,time,Counter thresholds,DoS,0.003
+trusted,UNSW-NB15,time,Counter thresholds,Exploits,0.011
+trusted,UNSW-NB15,time,Counter thresholds,Fuzzers,0.006
+trusted,UNSW-NB15,time,Counter thresholds,Generic,0.018
+trusted,UNSW-NB15,time,Counter thresholds,Reconnaissance,0.012
+trusted,UNSW-NB15,time,Counter thresholds,Shellcode,0.015
+trusted,UNSW-NB15,time,Counter thresholds,Worms,0.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Analysis,1.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Backdoor,0.9996
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,DoS,0.9998000000000001
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Exploits,1.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Fuzzers,1.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Generic,1.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Reconnaissance,1.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Shellcode,1.0
+trusted,UNSW-NB15,random,Ours: monotone GB + counters,Worms,1.0
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Analysis,1.0
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.998
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",DoS,0.9963999999999998
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Exploits,0.9996
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Fuzzers,1.0
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Generic,0.9992000000000001
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Reconnaissance,1.0
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Shellcode,0.999
+trusted,UNSW-NB15,random,"Monotone GB, per-flow (Abbasi et al.)",Worms,1.0
+trusted,UNSW-NB15,random,Counter thresholds,Analysis,0.0
+trusted,UNSW-NB15,random,Counter thresholds,Backdoor,0.0
+trusted,UNSW-NB15,random,Counter thresholds,DoS,0.008400000000000001
+trusted,UNSW-NB15,random,Counter thresholds,Exploits,0.0062
+trusted,UNSW-NB15,random,Counter thresholds,Fuzzers,0.006999999999999999
+trusted,UNSW-NB15,random,Counter thresholds,Generic,0.0086
+trusted,UNSW-NB15,random,Counter thresholds,Reconnaissance,0.0128
+trusted,UNSW-NB15,random,Counter thresholds,Shellcode,0.011600000000000001
+trusted,UNSW-NB15,random,Counter thresholds,Worms,0.0
+trusted,BoT-IoT,time,Ours: monotone GB + counters,DDoS,0.9968
+trusted,BoT-IoT,time,Ours: monotone GB + counters,Theft,0.0
+trusted,BoT-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",DDoS,0.3698
+trusted,BoT-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",Theft,0.0024000000000000002
+trusted,BoT-IoT,time,Counter thresholds,DDoS,0.124
+trusted,BoT-IoT,time,Counter thresholds,Theft,0.041
+trusted,BoT-IoT,random,Ours: monotone GB + counters,DDoS,0.999
+trusted,BoT-IoT,random,Ours: monotone GB + counters,DoS,0.999
+trusted,BoT-IoT,random,Ours: monotone GB + counters,Reconnaissance,0.8331999999999999
+trusted,BoT-IoT,random,Ours: monotone GB + counters,Theft,0.0
+trusted,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",DDoS,0.5444
+trusted,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",DoS,0.46020000000000005
+trusted,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",Reconnaissance,0.021
+trusted,BoT-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",Theft,0.0284
+trusted,BoT-IoT,random,Counter thresholds,DDoS,0.9965999999999999
+trusted,BoT-IoT,random,Counter thresholds,DoS,0.9962
+trusted,BoT-IoT,random,Counter thresholds,Reconnaissance,0.6357999999999999
+trusted,BoT-IoT,random,Counter thresholds,Theft,0.0
+trusted,ToN-IoT,time,Ours: monotone GB + counters,Backdoor,0.736
+trusted,ToN-IoT,time,Ours: monotone GB + counters,ddos,0.951
+trusted,ToN-IoT,time,Ours: monotone GB + counters,mitm,0.1726
+trusted,ToN-IoT,time,Ours: monotone GB + counters,password,0.8818000000000001
+trusted,ToN-IoT,time,Ours: monotone GB + counters,ransomware,0.19260000000000002
+trusted,ToN-IoT,time,Ours: monotone GB + counters,xss,0.8364
+trusted,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.9311999999999999
+trusted,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",ddos,0.943
+trusted,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",mitm,0.5882000000000001
+trusted,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",password,0.9513999999999999
+trusted,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",ransomware,0.5718
+trusted,ToN-IoT,time,"Monotone GB, per-flow (Abbasi et al.)",xss,0.7638
+trusted,ToN-IoT,time,Counter thresholds,Backdoor,0.0
+trusted,ToN-IoT,time,Counter thresholds,ddos,0.046
+trusted,ToN-IoT,time,Counter thresholds,mitm,0.21400000000000002
+trusted,ToN-IoT,time,Counter thresholds,password,0.018
+trusted,ToN-IoT,time,Counter thresholds,ransomware,0.016
+trusted,ToN-IoT,time,Counter thresholds,xss,0.037
+trusted,ToN-IoT,random,Ours: monotone GB + counters,Backdoor,0.645
+trusted,ToN-IoT,random,Ours: monotone GB + counters,ddos,0.8977999999999999
+trusted,ToN-IoT,random,Ours: monotone GB + counters,dos,0.28300000000000003
+trusted,ToN-IoT,random,Ours: monotone GB + counters,injection,0.7624000000000001
+trusted,ToN-IoT,random,Ours: monotone GB + counters,mitm,0.0076
+trusted,ToN-IoT,random,Ours: monotone GB + counters,password,0.8415999999999999
+trusted,ToN-IoT,random,Ours: monotone GB + counters,ransomware,0.027000000000000003
+trusted,ToN-IoT,random,Ours: monotone GB + counters,scanning,0.0048000000000000004
+trusted,ToN-IoT,random,Ours: monotone GB + counters,xss,0.845
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",Backdoor,0.9356
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",ddos,0.9028
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",dos,0.6152000000000001
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",injection,0.7043999999999999
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",mitm,0.0172
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",password,0.7816
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",ransomware,0.0522
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",scanning,0.0026000000000000003
+trusted,ToN-IoT,random,"Monotone GB, per-flow (Abbasi et al.)",xss,0.9152000000000001
+trusted,ToN-IoT,random,Counter thresholds,Backdoor,0.0
+trusted,ToN-IoT,random,Counter thresholds,ddos,0.021200000000000004
+trusted,ToN-IoT,random,Counter thresholds,dos,0.0
+trusted,ToN-IoT,random,Counter thresholds,injection,0.0
+trusted,ToN-IoT,random,Counter thresholds,mitm,0.0
+trusted,ToN-IoT,random,Counter thresholds,password,0.0
+trusted,ToN-IoT,random,Counter thresholds,ransomware,0.0
+trusted,ToN-IoT,random,Counter thresholds,scanning,0.0668
+trusted,ToN-IoT,random,Counter thresholds,xss,0.0
