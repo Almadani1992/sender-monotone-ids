@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Data-plane prototype on a replayed slice of the ToN-IoT test period (bmv2; sums over three seeds). Agree: packets with identical inputs, score and alarm in switch and model (both replays). FA: false alarms on the slice, a drifting time-ordered period. Evaded: detected attack flows that the switch no longer flags after the joint replay of all chosen modifications; Decoys: decoy flows flagged.}
+\label{tab:p4}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Replies & Detector & Agree & Det. & FA & Evaded & Decoys\\
+\midrule
+not trusted & \textbf{Ours} & 100.0 & 75.2 & 4.3 & 0/900 & 0/48869\\
+ & GB, same inputs & 100.0 & 95.3 & 8.1 & 204/900 & 0/2365\\
+ & GB, adv.\ retraining & 100.0 & 95.8 & 9.0 & 256/900 & 557/2407\\
+trusted & \textbf{Ours} & 100.0 & 98.6 & 12.7 & 0/900 & 0/53701\\
+ & GB, same inputs & 100.0 & 96.8 & 9.8 & 66/900 & 0/140\\
+ & GB, adv.\ retraining & 100.0 & 98.4 & 9.4 & 110/900 & 0/171\\
+\bottomrule
+\end{tabular}
+\end{table}

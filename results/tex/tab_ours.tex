@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Our detector at its validation threshold, as deployed (\%, mean over five seeds): detection, test false alarms (FA) and robust detection; Matched: robust detection at 1\,\% test false alarms; Bound: upper bound.}
+\label{tab:ours}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Data & Split & Det. & FA & Robust & Matched & Bound\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Server replies not trusted}}\\
+UNSW-NB15 & T & 11.2 & 0.11 & 11.2 & 11.2 & 98.6\\
+ & R & 11.6 & 0.17 & 11.6 & 11.6 & 99.1\\
+BoT-IoT & T & 99.6 & 0.25 & 99.6 & 100.0 & 100.0\\
+ & R & 98.2 & 0.96 & 98.2 & 98.2 & 100.0\\
+ToN-IoT & T & 68.0 & 10.96 & 68.0 & 0.6 & 68.5\\
+ & R & 37.0 & 0.98 & 37.0 & 37.0 & 88.7\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Server replies trusted}}\\
+UNSW-NB15 & T & 100.0 & 1.00 & 100.0 & 100.0 & 100.0\\
+ & R & 100.0 & 0.89 & 100.0 & 100.0 & 100.0\\
+BoT-IoT & T & 99.6 & 0.25 & 99.6 & 100.0 & 100.0\\
+ & R & 98.2 & 0.66 & 98.2 & 98.2 & 100.0\\
+ToN-IoT & T & 85.6 & 14.23 & 85.6 & 15.4 & 99.9\\
+ & R & 74.0 & 0.98 & 74.0 & 74.0 & 94.1\\
+\bottomrule
+\end{tabular}
+\end{table}

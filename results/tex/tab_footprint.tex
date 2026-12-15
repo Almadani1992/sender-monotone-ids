@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Model footprint (mean over runs): leaves (range-table entries) and distinct thresholds.}
+\label{tab:footprint}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Detector & Leaves & Thresholds\\
+\midrule
+RF + counters & 988 & 579\\
+GB + counters & 310 & 119\\
+RF, adv.\ retraining & 968 & 659\\
+GB, adv.\ retraining & 310 & 109\\
+GB, worst-case retraining & 310 & 121\\
+GB, same inputs as ours & 310 & 114\\
+Feature-drop & 362 & 110\\
+Monotone GB, no counters & 257 & 70\\
+Monotone RF + counters & 357 & 206\\
+Dominance rules & 64 & 735\\
+\textbf{Ours}: monotone GB + counters & 309 & 97\\
+\bottomrule
+\end{tabular}
+\end{table}
